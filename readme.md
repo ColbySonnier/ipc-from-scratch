@@ -2,7 +2,7 @@
 
 A lightweight IPC (inter-process communication) bridge between Java and Python using a shared text file as the message bus.
 
-Built from scratch — no libraries, no frameworks. Just two programs, two languages, one file.
+Built from scratch. There were no libraries and no frameworks. Just two programs, two languages, and one shared communication file.
 
 ---
 
@@ -13,24 +13,14 @@ I wanted to understand how two programs running different language runtimes coul
 ---
 
 ## AI Use
+
 All code in this project is 100% human written. AI was used as a tool for learning and for writing sections of the readme file.
+
 ---
 
 ## How It Works
 
 `bridge.txt` acts as a shared message bus. Both programs read from and write to it using the logic in their respective `DataBridge` files, which handle all the file I/O internally.
-
----
-
-## Project Structure
-custom-java-python-bridge/
-├── bridge.txt              # Shared message bus
-├── java_code/
-│   ├── Main.java           # Java entry point
-│   └── DataBridge.java     # Java-side file I/O handler
-└── python_code/
-├── Main.py             # Python entry point
-└── DataBridge.py       # Python-side file I/O handler
 
 ---
 
